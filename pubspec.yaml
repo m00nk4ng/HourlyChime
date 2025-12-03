@@ -1,0 +1,47 @@
+name: hourlychime_flutter
+description: "Remake of the Houly Chime app using Flutter framework"
+publish_to: 'none'
+version: 3.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # For Local Storage
+  shared_preferences: ^2.5.3
+
+  # for Freezed & JsonSerializable
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # For Notification
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  flutter_timezone: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # for Freezed & JsonSerializable
+  build_runner: ^2.10.0
+  freezed: ^3.2.3
+  json_serializable: ^6.11.1
+
+  # For App Icon
+  icons_launcher: ^3.0.3
+
+  # For App Launcher Name
+  launcher_name: ^1.0.2
+
+
+flutter:
+  uses-material-design: true
+
+# For App Launcher Name
+launcher_name:
+  default: "HourlyChime"
